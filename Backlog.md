@@ -3,9 +3,9 @@
 **Projecto**: Patinetsi
 **Fecha**: 20/11/21
 
-| ID | Summary | Description | Priority | Story | Status |
+| ID | Issue | Titulo | Descripción | Prioridad |  Estado |
 | --- | --- | --- | --- | --- | --- |
-| 1 | Summary | Description | Priority | Story | Status |
+| RI-01| #1 | Usuarios | Consulta de datos de los usuarios | Alta |Sin empezar|
 
 
 
