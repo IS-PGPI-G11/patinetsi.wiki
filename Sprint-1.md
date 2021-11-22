@@ -19,28 +19,41 @@
 | 1 | #X | Summary | Description | Priority | Story | Status |
 
 
+
 # Stand Ups
 
+| Desarrollador | Estado | Blockers |
+| --- | --- | --- |
+| Jose Luís A. Rocha  | x | x | 
+| José M. Nieves | x | x |
+| Pedro A. Pontiga | x | x | 
+| Fernando R. Ledesma  | x | x | 
+
+
 # Sprint Review
+  
+## tareas completadas
+  - #issue
+  - #issue
+  - #issue
+  - #issue
 
-# Review Sprint X
+## tareas no completadas
   
-  ## tareas presentadas
-  - #issue
-  - #issue
-  - #issue
-  - #issue
-  
-  ## proximas acciones
-  ### tareas a corregir
-  - #issue
-  - #issue
-  - #issue
-  
-  ### otra acciones a tomar
-  - a
-  - b
-
+## Proximas acciones
+- a @a #issue
+- b @b #issue
+- c @c #issue
 
 # Sprint Retrospective
 
+| Desarrollador | Mal | Bien | Sugerencia | Felicidad |
+| --- | --- | --- | --- | --- |
+| x | x | x | x | x |
+| x | x | x | x | x |
+| x | x | x | x | x |
+
+## Proximas acciones
+- a @a #issue
+- b @b #issue
+- c @c #issue
